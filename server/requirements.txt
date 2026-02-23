@@ -1,0 +1,6 @@
+Django
+djangorestframework
+djangorestframework-gis
+djangorestframework-simplejwt
+django-cors-headers
+psycopg2-binary
